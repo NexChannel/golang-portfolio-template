@@ -1,0 +1,49 @@
+{{define "nx-head"}}
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{.Title}}</title>
+  <meta name="description" content="Portofolio Nexchannel, yang sedang belajar ngoding Android, web, dan GIS.">
+  <link rel="stylesheet" href="/static/css/nexchannel/site.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+{{end}}
+
+{{define "nx-nav"}}
+<a class="skip" href="#main">Lompat ke isi</a>
+<header class="nav">
+  <nav class="wrap" aria-label="Utama">
+    <a class="brand" href="/">Nexchannel</a>
+    <ul>
+      <li><a href="/" {{if eq .Page "home"}}aria-current="page"{{end}}>Home</a></li>
+      <li><a href="/about" {{if eq .Page "about"}}aria-current="page"{{end}}>About</a></li>
+      <li><a href="/contact" {{if eq .Page "contact"}}aria-current="page"{{end}}>Contact</a></li>
+    </ul>
+  </nav>
+</header>
+{{end}}
+
+{{define "nx-scene"}}
+<div class="layer" data-speed="0.5"><img src="/static/images/nx/sky.webp" width="1600" height="1000" alt=""></div>
+<div class="layer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/static/images/nx/birds.png"><img src="/static/images/nx/birds.gif" data-gif="/static/images/nx/birds.gif" width="800" height="500" alt=""></picture></div>
+<div class="layer" data-speed="0.3"><img src="/static/images/nx/berg-top.webp" width="1600" height="1000" alt=""></div>
+<div class="layer"><img src="/static/images/nx/sea.webp" width="1600" height="1000" alt=""></div>
+<div class="layer" data-speed="0.15"><img src="/static/images/nx/berg-under.webp" width="1600" height="1000" alt="Gunung es: puncak kecil di atas laut, bagian yang jauh lebih besar di bawahnya"></div>
+<div class="layer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/static/images/nx/waves.png"><img src="/static/images/nx/waves.gif" data-gif="/static/images/nx/waves.gif" width="800" height="500" alt=""></picture></div>
+<div class="layer"><picture><source media="(prefers-reduced-motion: reduce)" srcset="/static/images/nx/bubbles.png"><img src="/static/images/nx/bubbles.gif" data-gif="/static/images/nx/bubbles.gif" width="800" height="500" alt=""></picture></div>
+{{end}}
+
+{{define "nx-foot"}}
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="/">Nexchannel</a>
+    <ul>
+      <li><a href="/about">About</a></li>
+      <li><a href="/contact">Contact</a></li>
+      <li><a href="https://github.com/NexChannel">GitHub</a></li>
+    </ul>
+  </div>
+</footer>
+<button class="pause" type="button" data-pause>Jeda animasi</button>
+<script src="/static/js/nexchannel.js"></script>
+{{end}}

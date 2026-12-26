@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+{{template "nx-head" .}}
+<body>
+{{template "nx-nav" .}}
+<main id="main">
+  <section class="hero">
+    {{template "nx-scene"}}
+    <div class="wrap hero__text">
+      <h1>Masih banyak di bawah permukaan.</h1>
+      <p class="lead">Halo, saya Nexchannel. Saya sedang belajar ngoding.</p>
+      <a class="btn" href="/contact">Hubungi saya</a>
+      <ul class="meta"><li>Android</li><li>Web</li><li>GIS</li></ul>
+    </div>
+  </section>
+
+  <section class="surface intro">
+    <div class="wrap">
+      <h2>Yang terlihat baru puncaknya.</h2>
+      <p class="lead">Di balik satu fitur yang jalan ada error yang dibaca, dicari sebabnya, lalu dicoba lagi.</p>
+    </div>
+  </section>
+
+  <section class="dive" aria-label="Bidang yang sedang saya dalami">
+    <div class="dive__pin">
+      <div class="wrap dive__stage">
+        <div>
+          <div class="dive__panels">
+            <article class="panel is-on"><h2>Android</h2><p class="lead">Membuat aplikasi ponsel dengan Kotlin di Android Studio.</p></article>
+            <article class="panel"><h2>Web</h2><p class="lead">Menyusun halaman dan server, termasuk situs ini yang memakai Go.</p></article>
+            <article class="panel"><h2>GIS</h2><p class="lead">Mengolah data wilayah menjadi peta dengan QGIS.</p></article>
+          </div>
+          <div class="gauge" aria-hidden="true"><span></span></div>
+        </div>
+        <div class="dive__view" aria-hidden="true">
+<img src="/static/images/nx/sky.webp" alt="">
+<img src="/static/images/nx/berg-top.webp" alt="">
+<img src="/static/images/nx/sea.webp" alt="">
+<img src="/static/images/nx/berg-under.webp" alt="">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="/static/images/nx/bubbles.png"><img src="/static/images/nx/bubbles.gif" data-gif="/static/images/nx/bubbles.gif" alt=""></picture>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="voyage">
+    <div class="voyage__pin">
+      <div class="wrap voyage__head">
+        <h2>Yang pernah saya buat</h2>
+        <p class="lead">Gulir terus untuk berlayar ke samping.</p>
+      </div>
+      <ul class="track">
+        <li class="card">
+          <div class="card__art"><img src="/static/images/nx/card-1.webp" alt="" loading="lazy"></div>
+          <div class="card__body"><h3>Galeri foto Android</h3><p>Aplikasi galeri dengan Kotlin dan Jetpack Compose.</p></div>
+        </li>
+        <li class="card">
+          <div class="card__art"><img src="/static/images/nx/card-2.webp" alt="" loading="lazy"></div>
+          <div class="card__body"><h3>Cek-in otomatis</h3><p>Aplikasi Android yang mengirim pesan dan lokasi saat tenggat terlewat.</p></div>
+        </li>
+        <li class="card">
+          <div class="card__art"><img src="/static/images/nx/card-3.webp" alt="" loading="lazy"></div>
+          <div class="card__body"><h3>Stok dan kasir toko</h3><p>Aplikasi web dengan Next.js untuk mencatat barang dan penjualan.</p></div>
+        </li>
+        <li class="card">
+          <div class="card__art"><img src="/static/images/nx/card-4.webp" alt="" loading="lazy"></div>
+          <div class="card__body"><h3>Peta sosial desa</h3><p>Peta batas RT yang disusun dengan QGIS.</p></div>
+        </li>
+        <li class="card">
+          <div class="card__art"><img src="/static/images/nx/card-5.webp" alt="" loading="lazy"></div>
+          <div class="card__body"><h3>Portofolio ini</h3><p>Situs dengan Go, parallax, pinned section, dan scroll menyamping.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wrap close">
+    <h2>Mau ngobrol soal kode?</h2>
+    <p class="lead">Saran, koreksi, atau ajakan belajar bareng, semuanya boleh.</p>
+    <a class="btn" href="/contact">Kirim pesan</a>
+  </section>
+</main>
+{{template "nx-foot" .}}
+</body>
+</html>

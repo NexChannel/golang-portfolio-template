@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+{{template "nx-head" .}}
+<body class="page-dark">
+{{template "nx-nav" .}}
+<main id="main">
+  <section class="wrap contact">
+    <div class="contact__info">
+      <h1>Sapa saya</h1>
+      <p class="lead">Tulis pesan di sini, atau lihat kode saya di <a href="https://github.com/NexChannel">GitHub</a>.</p>
+      <div class="porthole">
+        <img src="/static/images/nx/sky.webp" alt=""><img src="/static/images/nx/berg-top.webp" alt=""><img src="/static/images/nx/sea.webp" alt=""><img src="/static/images/nx/berg-under.webp" alt="Gunung es di laut">
+        <picture><source media="(prefers-reduced-motion: reduce)" srcset="/static/images/nx/waves.png"><img src="/static/images/nx/waves.gif" data-gif="/static/images/nx/waves.gif" alt=""></picture>
+      </div>
+    </div>
+    <div>
+        {{if .Sent}}<p class="note" role="status">Pesan Anda sudah tersimpan. Terima kasih!</p>{{end}}
+        {{if .Error}}<p class="note note--error" role="alert">{{.Error}}</p>{{end}}
+        <form class="form" method="post" action="/contact">
+          <label for="nama">Nama</label>
+          <input id="nama" name="nama" autocomplete="name" maxlength="80" required value="{{.Nama}}">
+          <label for="balasan">Email atau kontak untuk dibalas</label>
+          <input id="balasan" name="balasan" maxlength="120" required value="{{.Balasan}}">
+          <label for="pesan">Pesan</label>
+          <textarea id="pesan" name="pesan" maxlength="2000" required>{{.Pesan}}</textarea>
+          <div class="trap" aria-hidden="true"><label for="situs">Kosongkan</label><input id="situs" name="situs" tabindex="-1" autocomplete="off"></div>
+          <button class="btn" type="submit">Kirim pesan</button>
+        </form>
+    </div>
+  </section>
+</main>
+{{template "nx-foot" .}}
+</body>
+</html>
