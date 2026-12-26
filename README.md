@@ -2,6 +2,7 @@
 
 Template website portfolio sederhana yang dibuat menggunakan **Go**,
 `net/http`, dan `gorilla/mux`.
+<img width="1280" height="800" alt="tampilan-home" src="https://github.com/user-attachments/assets/2400c167-206c-4515-aa20-9bde1802d58d" />
 
 ## Fitur
 
